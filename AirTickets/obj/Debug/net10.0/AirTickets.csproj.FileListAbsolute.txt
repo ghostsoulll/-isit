@@ -1,0 +1,14 @@
+C:\Users\motya\Desktop\c#\AirTickets\bin\Debug\net10.0\AirTickets.exe
+C:\Users\motya\Desktop\c#\AirTickets\bin\Debug\net10.0\AirTickets.deps.json
+C:\Users\motya\Desktop\c#\AirTickets\bin\Debug\net10.0\AirTickets.runtimeconfig.json
+C:\Users\motya\Desktop\c#\AirTickets\bin\Debug\net10.0\AirTickets.dll
+C:\Users\motya\Desktop\c#\AirTickets\bin\Debug\net10.0\AirTickets.pdb
+C:\Users\motya\Desktop\c#\AirTickets\obj\Debug\net10.0\AirTickets.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\motya\Desktop\c#\AirTickets\obj\Debug\net10.0\AirTickets.AssemblyInfoInputs.cache
+C:\Users\motya\Desktop\c#\AirTickets\obj\Debug\net10.0\AirTickets.AssemblyInfo.cs
+C:\Users\motya\Desktop\c#\AirTickets\obj\Debug\net10.0\AirTickets.csproj.CoreCompileInputs.cache
+C:\Users\motya\Desktop\c#\AirTickets\obj\Debug\net10.0\AirTickets.dll
+C:\Users\motya\Desktop\c#\AirTickets\obj\Debug\net10.0\refint\AirTickets.dll
+C:\Users\motya\Desktop\c#\AirTickets\obj\Debug\net10.0\AirTickets.pdb
+C:\Users\motya\Desktop\c#\AirTickets\obj\Debug\net10.0\AirTickets.genruntimeconfig.cache
+C:\Users\motya\Desktop\c#\AirTickets\obj\Debug\net10.0\ref\AirTickets.dll

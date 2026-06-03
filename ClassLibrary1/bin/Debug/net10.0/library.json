@@ -1,0 +1,17 @@
+{
+  "Books": [
+    {
+      "Id": 1,
+      "Title": "\u0413\u0430\u0440\u0440\u0438 \u041F\u043E\u0442\u0442\u0435\u0440",
+      "Author": "\u0414\u0436\u043E\u0443\u043D \u0420\u043E\u0443\u043B\u0438\u043D\u0433",
+      "Year": 2003
+    }
+  ],
+  "Readers": [],
+  "IssuedBooks": [],
+  "ReturnedBooks": [],
+  "NextBookId": 2,
+  "NextReaderId": 1,
+  "NextIssuedId": 1,
+  "NextReturnId": 1
+}

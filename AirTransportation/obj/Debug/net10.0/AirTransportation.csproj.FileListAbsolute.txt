@@ -1,0 +1,14 @@
+C:\Users\motya\Desktop\c#\AirTransportation\bin\Debug\net10.0\AirTransportation.exe
+C:\Users\motya\Desktop\c#\AirTransportation\bin\Debug\net10.0\AirTransportation.deps.json
+C:\Users\motya\Desktop\c#\AirTransportation\bin\Debug\net10.0\AirTransportation.runtimeconfig.json
+C:\Users\motya\Desktop\c#\AirTransportation\bin\Debug\net10.0\AirTransportation.dll
+C:\Users\motya\Desktop\c#\AirTransportation\bin\Debug\net10.0\AirTransportation.pdb
+C:\Users\motya\Desktop\c#\AirTransportation\obj\Debug\net10.0\AirTransportation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\motya\Desktop\c#\AirTransportation\obj\Debug\net10.0\AirTransportation.AssemblyInfoInputs.cache
+C:\Users\motya\Desktop\c#\AirTransportation\obj\Debug\net10.0\AirTransportation.AssemblyInfo.cs
+C:\Users\motya\Desktop\c#\AirTransportation\obj\Debug\net10.0\AirTransportation.csproj.CoreCompileInputs.cache
+C:\Users\motya\Desktop\c#\AirTransportation\obj\Debug\net10.0\AirTransportation.dll
+C:\Users\motya\Desktop\c#\AirTransportation\obj\Debug\net10.0\refint\AirTransportation.dll
+C:\Users\motya\Desktop\c#\AirTransportation\obj\Debug\net10.0\AirTransportation.pdb
+C:\Users\motya\Desktop\c#\AirTransportation\obj\Debug\net10.0\AirTransportation.genruntimeconfig.cache
+C:\Users\motya\Desktop\c#\AirTransportation\obj\Debug\net10.0\ref\AirTransportation.dll

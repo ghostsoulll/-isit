@@ -1,0 +1,14 @@
+C:\Users\motya\Desktop\c#\WarehouseApp\bin\Debug\net10.0\WarehouseApp.exe
+C:\Users\motya\Desktop\c#\WarehouseApp\bin\Debug\net10.0\WarehouseApp.deps.json
+C:\Users\motya\Desktop\c#\WarehouseApp\bin\Debug\net10.0\WarehouseApp.runtimeconfig.json
+C:\Users\motya\Desktop\c#\WarehouseApp\bin\Debug\net10.0\WarehouseApp.dll
+C:\Users\motya\Desktop\c#\WarehouseApp\bin\Debug\net10.0\WarehouseApp.pdb
+C:\Users\motya\Desktop\c#\WarehouseApp\obj\Debug\net10.0\WarehouseApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\motya\Desktop\c#\WarehouseApp\obj\Debug\net10.0\WarehouseApp.AssemblyInfoInputs.cache
+C:\Users\motya\Desktop\c#\WarehouseApp\obj\Debug\net10.0\WarehouseApp.AssemblyInfo.cs
+C:\Users\motya\Desktop\c#\WarehouseApp\obj\Debug\net10.0\WarehouseApp.csproj.CoreCompileInputs.cache
+C:\Users\motya\Desktop\c#\WarehouseApp\obj\Debug\net10.0\WarehouseApp.dll
+C:\Users\motya\Desktop\c#\WarehouseApp\obj\Debug\net10.0\refint\WarehouseApp.dll
+C:\Users\motya\Desktop\c#\WarehouseApp\obj\Debug\net10.0\WarehouseApp.pdb
+C:\Users\motya\Desktop\c#\WarehouseApp\obj\Debug\net10.0\WarehouseApp.genruntimeconfig.cache
+C:\Users\motya\Desktop\c#\WarehouseApp\obj\Debug\net10.0\ref\WarehouseApp.dll

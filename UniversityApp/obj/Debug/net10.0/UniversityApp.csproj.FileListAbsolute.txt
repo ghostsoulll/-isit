@@ -1,0 +1,14 @@
+C:\Users\motya\Desktop\c#\UniversityApp\bin\Debug\net10.0\UniversityApp.exe
+C:\Users\motya\Desktop\c#\UniversityApp\bin\Debug\net10.0\UniversityApp.deps.json
+C:\Users\motya\Desktop\c#\UniversityApp\bin\Debug\net10.0\UniversityApp.runtimeconfig.json
+C:\Users\motya\Desktop\c#\UniversityApp\bin\Debug\net10.0\UniversityApp.dll
+C:\Users\motya\Desktop\c#\UniversityApp\bin\Debug\net10.0\UniversityApp.pdb
+C:\Users\motya\Desktop\c#\UniversityApp\obj\Debug\net10.0\UniversityApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\motya\Desktop\c#\UniversityApp\obj\Debug\net10.0\UniversityApp.AssemblyInfoInputs.cache
+C:\Users\motya\Desktop\c#\UniversityApp\obj\Debug\net10.0\UniversityApp.AssemblyInfo.cs
+C:\Users\motya\Desktop\c#\UniversityApp\obj\Debug\net10.0\UniversityApp.csproj.CoreCompileInputs.cache
+C:\Users\motya\Desktop\c#\UniversityApp\obj\Debug\net10.0\UniversityApp.dll
+C:\Users\motya\Desktop\c#\UniversityApp\obj\Debug\net10.0\refint\UniversityApp.dll
+C:\Users\motya\Desktop\c#\UniversityApp\obj\Debug\net10.0\UniversityApp.pdb
+C:\Users\motya\Desktop\c#\UniversityApp\obj\Debug\net10.0\UniversityApp.genruntimeconfig.cache
+C:\Users\motya\Desktop\c#\UniversityApp\obj\Debug\net10.0\ref\UniversityApp.dll
